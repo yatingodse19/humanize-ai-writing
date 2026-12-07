@@ -1,0 +1,12 @@
+{
+  "name": "humanize-ai-writing",
+  "owner": { "name": "yatingodse19" },
+  "plugins": [
+    {
+      "name": "humanize-ai-writing",
+      "source": "./",
+      "description": "Rewrite AI-sounding text so it reads like a person wrote it, without changing the facts.",
+      "version": "1.0.0"
+    }
+  ]
+}

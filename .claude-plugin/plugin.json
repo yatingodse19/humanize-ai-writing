@@ -1,0 +1,10 @@
+{
+  "name": "humanize-ai-writing",
+  "version": "1.0.0",
+  "description": "Rewrite AI-sounding text so it reads like a person wrote it, using a catalog of 223 AI-writing patterns current to late 2026 and a scanner that scores text before and after.",
+  "author": { "name": "yatingodse19" },
+  "homepage": "https://github.com/yatingodse19/humanize-ai-writing",
+  "repository": "https://github.com/yatingodse19/humanize-ai-writing",
+  "license": "MIT",
+  "keywords": ["humanize", "humanizer", "ai-writing", "ai-detection", "writing", "editing", "claude-skill"]
+}
