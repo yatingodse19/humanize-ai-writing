@@ -1,6 +1,9 @@
 {
   "name": "humanize-ai-writing",
-  "owner": { "name": "yatingodse19" },
+  "description": "Claude skill that rewrites AI-sounding text so it reads like a person wrote it, without changing the facts.",
+  "owner": {
+    "name": "yatingodse19"
+  },
   "plugins": [
     {
       "name": "humanize-ai-writing",
