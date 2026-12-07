@@ -6,14 +6,14 @@ It works from a catalog of 223 AI-writing patterns current to late 2026. The cat
 
 ## What it fixes
 
-- **Inflated significance:** "stands as a testament to", "marking a pivotal moment", "shaped broader discussions about…"
-- **Contrast templates:** "not just X, but Y", "it's not X, it's Y", and the 2026 favourite, "Y rather than X"
-- **Trailing commentary:** ", highlighting the importance of…", ", ensuring that…"
-- **AI vocabulary by model era:** from delve, tapestry and underscore (2023) to dependable, steady and quietly (2026)
-- **Newer habits:** "this distinction matters because", "without sacrificing", "The result? …", corrective disclaimers
-- **Formatting:** bold-label bullets, emoji bullets, Title Case Headings, hashtag walls, heavy em dashes, and the opposite problem: text with no dashes, semicolons or parentheses at all
-- **Leftover chatbot text:** "Certainly!", "I hope this helps", `[Your Name]`, `oaicite`, `utm_source=chatgpt.com`
-- **Docs habits:** answering objections nobody raised, rejecting options nobody would consider, headings repeated as the first sentence
+- Inflated significance ("stands as a testament to", "marking a pivotal moment", "shaped broader discussions about…")
+- Contrast templates ("not just X, but Y", "it's not X, it's Y") and the form most common in 2026 output, "Y rather than X"
+- Commentary tacked onto the end of a sentence (", highlighting the importance of…", ", ensuring that…")
+- AI vocabulary, which shifts with each model generation: "delve", "tapestry" and "underscore" in 2023; "dependable", "steady" and "quietly" in 2026
+- Newer habits such as "this distinction matters because", "without sacrificing", "The result? …" and corrective disclaimers
+- Formatting: bold-label bullets, emoji bullets, Title Case Headings, hashtag walls and heavy em dashes, plus the opposite problem of text with no dashes, semicolons or parentheses at all
+- Leftover chatbot text ("Certainly!", "I hope this helps", `[Your Name]`, `oaicite`, `utm_source=chatgpt.com`)
+- Docs habits: answering objections nobody raised, rejecting options nobody would consider, and repeating a heading as the first sentence under it
 
 ## What it will not do
 
@@ -29,7 +29,7 @@ After:
 
 > Dr. Anika Rao is a Canadian marine biologist who studies kelp forest restoration along the Pacific coast. Her research looks at how ocean temperature affects biodiversity in coastal ecosystems. [...] The CBC and The Globe and Mail have both reported on her work.
 
-Scanner score: 17.8 → 0 tells per 100 words. All names, dates and figures kept.
+The scanner score dropped from 17.8 to 0 tells per 100 words, and every name, date and figure was kept.
 
 ## Install
 
@@ -97,11 +97,11 @@ tests/
 
 ## How well it works
 
-In testing on four sample texts (a bio, a LinkedIn post, a product blog and a README), rewrites made with the skill passed 28 of 28 checks, against 24 of 28 for the same model without it. Both brought the tell score close to zero. The difference was faithfulness: without the skill, the model invented details ("I just kept applying", claims about hotel Wi-Fi) and kept some puffery. With it, every fact stayed and nothing was added. These were single runs on a small set, so treat the numbers as a rough guide.
+On three sample texts (a bio, a LinkedIn post and a product blog), rewrites made with the skill passed 28 of 28 checks, against 24 of 28 for the same model without it. Both versions brought the tell score close to zero, so the scores alone did not separate them. Without the skill, the model invented details ("I just kept applying", claims about hotel Wi-Fi) and kept some puffery; with it, every fact stayed and nothing was added. A fourth test rewrote a README in place and left its code block and numbers unchanged. These were single runs on a small set, so treat the numbers as a rough guide.
 
 ## Contributing
 
-AI writing habits change with every model release, so the catalog needs regular updates. Issues and pull requests are welcome, especially:
+AI writing habits shift quickly (Graphite found that 55 to 72 percent of a model's tells are not shared with the previous version of the same model), so the catalog needs regular updates. Issues and pull requests are welcome, especially:
 
 - new patterns, with a real example and a source
 - false positives the scanner flags in human writing
